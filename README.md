@@ -53,4 +53,16 @@
     `extra_objects = ["pciutils/*.a"]` (Linux/MacOS)
 <br>
 
+- [Neargye/**magic_enum**](https://github.com/MineFartsEmbed/magic_enum) \
+    `#include "magic_enum/magic_enum_all.hpp"`
+<br>
+
+- [**ww898**/utf-cpp](https://github.com/MineFartsEmbed/ww898) \
+    `#include "ww898/utf_converters.hpp"`
+<br>
+
+- [gafoo173/**HardView**](https://github.com/MineFartsEmbed/HardView) \
+    `#include "HardView/HardViewC++.h"`
+<br>
+
 ---
