@@ -9,8 +9,8 @@ def run(kw:dict) -> None:
 
     if platform in ['linux', 'darwin']:
         kw['extra_objects'] += \
-            "pciutils/*.a", \
-            "hwinfo/*.a",
+            "hwinfo/*.a", \
+            "pciutils/*.a",
 
     elif platform == 'win32':
         kw['extra_link_args'] += "/DEBUG",
