@@ -10,13 +10,13 @@ using ulong = unsigned long;
     #define LINUX
 #endif
 
-#if __has_include(<pybind11/pybind11.h>)
-    #include <pybind11/pybind11.h>
-    #include <pybind11w/pybind11w.h>
-    namespace py = pybind11;
-    using pyobj = pybind11::object;
-    using pymod = pybind11::module_;
-    inline auto& import = pybind11::module_::import;
+#if __has_include(<pybind20/pybind20.h>)
+    #include <pybind20/pybind20.h>
+    #include <pybind20w/pybind20w.h>
+    namespace py = pybind20;
+    using pyobj = pybind20::object;
+    using pymod = pybind20::module_;
+    inline auto& import = pybind20::module_::import;
 #endif
 
 #if __has_include(<filesystem>)
