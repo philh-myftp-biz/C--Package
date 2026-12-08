@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Phil Hunt
 #pragma once
 
 using uint = unsigned int;

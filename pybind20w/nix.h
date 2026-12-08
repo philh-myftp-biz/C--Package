@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Phil Hunt
+
 #include <execinfo.h>
 #include <sstream>
 #include <mutex>

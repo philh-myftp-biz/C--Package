@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Phil Hunt
+
 #ifdef __linux__
 #include <stdlib.h>
 #include <stdarg.h>

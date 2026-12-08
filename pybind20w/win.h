@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Phil Hunt
+
 #define WIN32_LEAN_AND_MEAN
 #define NOMINMAX
 #include <windows.h>

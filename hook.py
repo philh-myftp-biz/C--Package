@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Phil Hunt
+
 from itertools import chain
 from sys import platform
 from pathlib import Path
