@@ -2586,3 +2586,6 @@ protected:
 };
 
 } // namespace argparse
+
+using argparse::ArgumentParser;
+
