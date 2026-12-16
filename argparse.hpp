@@ -1711,6 +1711,20 @@ public:
     index_argument(argument);
     return *argument;
   }
+  
+  template <typename Type>
+  void add_argument(
+      std::string_view name,
+      Type def_value,
+      std::string help
+  ) {
+      add_argument(
+          std::string{'-', name[0]},
+          "--" + std::string(name)
+      )
+      .default_value<Type>(def_value)
+      .help(help);
+  }
 
   class MutuallyExclusiveGroup {
     friend class ArgumentParser;
