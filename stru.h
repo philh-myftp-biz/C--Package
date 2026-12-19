@@ -111,7 +111,7 @@ namespace stru {
 
     //===============================================================================
 
-    vector<str> split(str source, const str& delim) {
+    std::vector<str> split(str source, const str& delim) {
 
         std::vector<str> parts;
     
